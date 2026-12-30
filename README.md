@@ -187,7 +187,7 @@ The toolbar app in Astro keeps these fields but doesn't show them. A pick shows 
 
 - Tested with Astro 6.
 - In Astro, it talks to the dev server over Vite's HMR connection.
-- The standalone server is tested with Node 24. `npm test` runs its tests, and `node test/browser.mjs` tries it in a browser if you have Playwright.
+- The standalone server is tested with Node 22 and 24, on Linux and Windows. `npm test` runs its tests, and `node test/browser.mjs` tries it in a browser if you have Playwright.
 
 ## License
 
